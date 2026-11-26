@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
@@ -97,15 +97,27 @@ body {
   background: radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.5) 100%);
 }
 
+#loading { position: absolute; left: 0; right: 0; bottom: 12%; text-align: center; color: #4f7f9c; font-size: 13px; letter-spacing: 2px; }
 </style>
 </head>
 <body>
 <div id="stage">
   <canvas id="game" width="360" height="780"></canvas>
+  <div id="loading">加载中…</div>
 </div>
 <div id="bootErr" style="position:fixed;inset:0;display:none;z-index:99;padding:24px;box-sizing:border-box;background:#050b16;color:#ff8a8a;font:15px/1.7 system-ui,sans-serif;white-space:pre-wrap"></div>
 <script src="js/game.js"></script>
 <script>
+(function () {
+  var tick = setInterval(function () {
+    if (window.__XH) {
+      var el = document.getElementById("loading");
+      if (el) el.style.display = "none";
+      clearInterval(tick);
+    }
+  }, 200);
+})();
+
 setTimeout(function () {
   if (window.__XH) return;
   var el = document.getElementById('bootErr');

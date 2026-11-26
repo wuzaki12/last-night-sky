@@ -6,7 +6,9 @@
 
 ## 玩
 
-**在线版**：<https://www.bilibili.com/toy/last-night-sky/>（B 站 Toy 平台，手机竖屏）
+**在线版**：<https://wuzaki12.github.io/last-night-sky/>（GitHub Pages，双击即玩）
+
+**B 站版**：<https://www.bilibili.com/toy/last-night-sky/>（手机竖屏，带云存档）
 
 **本地版**：直接双击 `index.html` 即可，不需要服务器、不需要安装任何东西。
 
