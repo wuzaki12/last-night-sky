@@ -1,0 +1,85 @@
+﻿《昨日夜空的先锋机》素材来源与许可清单
+================================================
+生成日期：2026-11-26
+适用版本：v49
+
+一、结论先说
+------------------------------------------------
+本作所有音频素材都是 CC0（公有领域奉献）或本项目自制。
+CC0 在法律上"不需要署名"，这份清单只是留个凭证：
+  · 万一有人质疑素材来源，能立刻拿出出处
+  · 后续想替换某个音效时，知道该去哪儿找同类
+  · 比赛/合作需要填写"素材来源表"时可以直接抄
+
+二、音效（assets/sfx/v2/，共 25 个）
+------------------------------------------------
+来源：Freesound.org（CC0 1.0 Universal）
+处理：截取、变调、淡入淡出、单声道 22050Hz、响度归一
+
+文件名               Freesound ID   用途
+laser                414888         光形态射击
+laser_dark           413057         暗形态射击
+boom_small           145788         小爆炸
+boom_mid             315826         中爆炸
+boom_big             189779         大爆炸 / BOSS 击破
+deepboom             165109         冲击 / 爆发
+hit_player           418194         玩家受伤
+crunch               392883         眼球类脆裂
+squish               271666         番茄怪捏碎
+eyeball_pop          414296 + 445109  眼球怪爆破（两层叠加）
+fruit_drop           556975         眼球怪出场（果子掉落）
+leaf_crunch          179338         黄蜂出场（枯叶踩碎）
+powerup              220173         速射 / 火力提升
+coin                 146723         连击 / 掉落
+whoosh               683101         手部挥动
+flashbang            693421         闪光弹
+fire                 539972         火焰起燃
+heartbeat            369017         前情心跳
+metal                406562         金属撞击（护盾 / 被弹开）
+click                220171         按钮点击
+chain_tesla          362975 + 531421 + 512471  锁链电弧（线圈 + 电弧循环 + 单次放电）
+boss_ship            556714         武装舰登场（金属呻吟）
+boss_storm           146932         风暴登场（阵风）
+boss_eye             268577         深渊之眼登场（低频轰鸣）
+boss_cerberus        481642         三头犬登场（低吼）
+
+单条素材页地址形如：https://freesound.org/s/<ID>/
+
+三、音乐
+------------------------------------------------
+assets/music/bgm_v3.wav        90 秒循环    由 MiniMax + DSH 制作
+    制作方式：MiniMax 生成音乐素材，DSH（DeepSeek Harness）完成剪辑与后期。
+    本项目做过的处理：原始文件 bgm_final_2cycles.wav（180 秒，2 遍相同循环）
+          去掉重复的第二遍、峰值归一到 0.90；未做变调、未重新编曲。
+    版权归属：作者本人持有（AI 辅助生成内容的权属按所在平台条款执行）。
+
+四、前情音轨
+------------------------------------------------
+assets/intro/soundtrack_v2.wav   17.3 秒     本项目自制
+    做法：把上表中的 CC0 音效（heartbeat / whoosh / fizz / fire /
+          crunch / squish / metal 等）按分镜时间轴叠加、变调、包络处理而成。
+    因此其许可随上游素材，同为 CC0。
+
+五、代码与字体
+------------------------------------------------
+· 游戏本体：本项目原创（单个 game_v51.js，Canvas 2D，无框架）
+· 像素字体：缝合像素字体 Fusion Pixel Font 12px（monospaced / zh_hans）
+      assets/fusion12.woff2（673 KB）
+      许可：SIL Open Font License 1.1（允许商用、允许嵌入、允许再分发）
+      上游项目：https://github.com/TakWolf/fusion-pixel-font
+      其字形合成自 Ark Pixel Font（OFL 1.1）、Cubic 11（OFL 1.1）等
+      完整许可文本见 assets/OFL-fusion-pixel.txt
+· 标题书法字：调用系统字体（STXingkai / 楷体 / serif 等），未打包字体文件
+· 无任何第三方 JS 库
+· 唯一外部请求：Toy 平台 SDK 脚本（https://s1.hdslb.com/bfs/seed/toy/app/sdk/toy-sdk.js），
+  仅 http(s) 环境注入，按平台条款使用
+· Toy SDK：由平台在页面加载时注入（https://s1.hdslb.com/bfs/seed/toy/app/sdk/toy-sdk.js），
+  不属于本包内容，按平台条款使用
+
+六、图片
+------------------------------------------------
+· assets/bg_half.png         本项目自制（程序绘制的星空底板）
+· assets/intro/frame_*.png   本项目自制（415 帧，逐帧渲染导出）
+
+------------------------------------------------
+如需逐条核对：ID 都在本文件里，打开 https://freesound.org/s/<ID>/ 即可查看原素材与许可。

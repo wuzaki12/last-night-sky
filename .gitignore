@@ -1,0 +1,3 @@
+﻿# 大文件走 Git LFS 不方便，直接普通提交；这里只是排除系统垃圾文件
+.DS_Store
+Thumbs.db
